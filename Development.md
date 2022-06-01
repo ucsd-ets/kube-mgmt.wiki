@@ -1,7 +1,7 @@
 ## Update Opa Chart
 1. When editing chart, use the opa-control/values.yaml to edit all subchart values. It contains sections for itself and each subchart. 
 2. If multiple subcharts require access to the same value, use the `global` section and in the template.yaml files, use `.Values.global...` to access value.
-3. If only making value edits, make the changes in /opt/kubeops/releases/opa-control/dsmlp.yaml and move to the last step
+3. If only making value edits, make the changes in /opt/kubeops/releases/opa-control/dsmlp.yaml and move to the last step. If also editing yaml files in the charts, continue to the next step.
 3. Update version number in opa-control/Chart.yaml.
 4. `scp -r` files to master and run the following there.
 5. `helm package opa-control` to bundle the chart
