@@ -26,3 +26,4 @@
 1. Removed 'v1' from webhooks.admissionReviewVersions in webhookconfiguration.yaml and extrawebhookconfiguration.yaml
 2. Explicitly set namespace for all resources
 3. Move opa-cert secret from webhookconfiguration.yaml to secrets.yaml since there are multiple webhooks and only one secret needed.
+4. All certs and keys need to be base64 encrypted before putting them into the chart.
