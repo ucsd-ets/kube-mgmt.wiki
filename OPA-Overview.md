@@ -8,8 +8,11 @@ The OPA helm chart is split into a parent chart, opa-control, and 3 subcharts: b
 ## Resources
 
 [OPA](https://www.openpolicyagent.org/docs/latest/)
+
 [OPA Bundle Server](https://www.openpolicyagent.org/docs/latest/management-bundles/)
+
 [Webhooks](https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/)
+
 [IP Policy](https://docs.nginx.com/nginx-ingress-controller/configuration/policy-resource/)
 
 
